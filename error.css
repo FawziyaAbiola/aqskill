@@ -1,0 +1,151 @@
+<<<<<<< HEAD
+/* General container */
+.screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  background-color: #f5f7fb; /* matches Figma light bg */
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Image box (woman + shadow) */
+.image-box {
+  position: relative;
+  display: flex ;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5%;  /* space between image and text */
+}
+
+.female {
+  border-radius: 15px;
+  z-index: 2; /* keeps it above shadow */
+}
+
+.shadow {
+   position: absolute;
+  bottom: 0;           /* stick to the bottom of the .image-box */
+  left: 50%;           /* center horizontally */
+  transform: translateX(-50%);
+  width: auto;         /* keep its own width */
+  height: auto;
+  z-index: 2;          /* sits on top */
+}
+
+/* Text below image */
+.text-box h1 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+.text-box p {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 0 0;
+}
+
+/* Button */
+.button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 90%;
+  max-width: 300px;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+
+
+
+=======
+/* General container */
+.screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  background-color: #f5f7fb; /* matches Figma light bg */
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Image box (woman + shadow) */
+.image-box {
+  position: relative;
+  display: flex ;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5%;  /* space between image and text */
+}
+
+.female {
+  border-radius: 15px;
+  z-index: 2; /* keeps it above shadow */
+}
+
+.shadow {
+   position: absolute;
+  bottom: 0;           /* stick to the bottom of the .image-box */
+  left: 50%;           /* center horizontally */
+  transform: translateX(-50%);
+  width: auto;         /* keep its own width */
+  height: auto;
+  z-index: 2;          /* sits on top */
+}
+
+/* Text below image */
+.text-box h1 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+.text-box p {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 0 0;
+}
+
+/* Button */
+.button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 90%;
+  max-width: 300px;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+
+
+
+>>>>>>> 3fba02164056736e20ec64a2a50f0e1c37a0cd8c
